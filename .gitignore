@@ -1,8 +1,15 @@
+### Local reports and H2 databases ###
+*.docx
+*.pdf
+*.mv.db
+*.trace.db
+/data/
+/data_backup*/
+
 ### IntelliJ IDEA ###
 .idea/
 *.iml
 /target/
-/data/
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
